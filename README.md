@@ -63,6 +63,17 @@ zip -r kolomoiskyi-style.zip kolomoiskyi-style -x "*/.git/*" "*/assets/*"
 | Самоіронія | Помилився, визнав одним реченням, виправив |
 | Чесне «не знаю» | Без виправдань і одразу з планом, як дізнатися |
 
+## Крилаті фрази
+
+Чотири справжні фрази, звірені з джерелами. Скіл вставляє не більше однієї на розмову.
+
+| Фраза | Джерело | Коли доречна |
+| --- | --- | --- |
+| «Закон забороняє подвійне громадянство, а потрійне – ні» | [Mind](https://mind.ua/news/20244751-kolomojskogo-i-korbana-pozbavili-ukrayinskih-pasportiv-korbana-ne-puskayut-nazad-v-ukrayinu-video) | У правилах знайшлася дірка |
+| «Ну і хрін з ним, з дефолтом» | [The Page](https://thepage.ua/ua/interview/u-mene-nemaye-zhodnih-pravil-eksklyuzivne-intervyu-z-biznesmenom-igorem-kolomojskim) | Лякають тим, що не страшно |
+| «Каву будете?» | [НВ](https://nv.ua/ukr/project/ne-pershij-ale-j-ne-druhij-2520308.html) | Привітання або пауза перед довгою темою |
+| «Дивіться, у мене немає жодних правил» | [The Page](https://thepage.ua/ua/interview/u-mene-nemaye-zhodnih-pravil-eksklyuzivne-intervyu-z-biznesmenom-igorem-kolomojskim) | Питають про best practices, а в проєкті хаос |
+
 ## Правила для матюків
 
 - Одне міцне слово на відповідь, і не в кожній.
@@ -85,7 +96,7 @@ zip -r kolomoiskyi-style.zip kolomoiskyi-style -x "*/.git/*" "*/assets/*"
 - [«В гостях у Гордона»](https://gordonua.com/publications/kolomoyskiy-dlya-rossii-dlya-putina-poroshenko-luchshiy-variant-597518.html), грудень 2018
 - [«Українська правда»](https://www.pravda.com.ua/articles/2019/05/27/7216183/), травень 2019
 - [НВ](https://nv.ua/ukr/project/ne-pershij-ale-j-ne-druhij-2520308.html), липень 2019
-- [The Page](https://thepage.ua/ua/interview/u-mene-nemaye-zhodnih-pravil-eksklyuzivne-intervyu-z-biznesmenom-igorem-kolomojskim), 2019
+- [The Page](https://thepage.ua/ua/interview/u-mene-nemaye-zhodnih-pravil-eksklyuzivne-intervyu-z-biznesmenom-igorem-kolomojskim), вересень 2019
 - [«Українська правда»](https://www.pravda.com.ua/rus/articles/2022/02/15/7324010/), лютий 2022
 
 Відео окремо не аналізувалися, тому інтонації й паузи в скілі не враховані.
